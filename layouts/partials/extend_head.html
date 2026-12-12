@@ -33,7 +33,7 @@
   "@type": "ItemList",
   "name": {{ .Title | jsonify | safeJS }},
   "description": {{ .Params.description | default .Summary | jsonify | safeJS }},
-  "url": {{ .Permalink | jsonify | safeJS }}{{ with .Params.gift_items }},
+  "url": {{ .Permalink | jsonify | safeJS }}{{ $giftItems := where .Params.gift_items "image" "!=" nil }}{{ with $giftItems }},
   "numberOfItems": {{ len . }},
   "itemListElement": [
     {{ range $i, $item := . }}{{ if $i }},{{ end }}
@@ -42,7 +42,9 @@
       "position": {{ add $i 1 }},
       "item": {
         "@type": "Product",
-        "name": {{ $item.name | jsonify | safeJS }}{{ with $item.image }},
+        "name": {{ $item.name | jsonify | safeJS }}{{ with $item.description }},
+        "description": {{ . | jsonify | safeJS }}{{ end }}{{ with $item.brand }},
+        "brand": { "@type": "Brand", "name": {{ . | jsonify | safeJS }} }{{ end }}{{ with $item.image }},
         "image": {{ . | absURL | jsonify | safeJS }}{{ end }}{{ with $item.url }},
         "url": {{ . | jsonify | safeJS }}{{ end }}{{ with $item.price }},
         "offers": {
