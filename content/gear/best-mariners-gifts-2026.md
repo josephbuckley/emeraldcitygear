@@ -1,7 +1,7 @@
 ---
 title: "The Best Seattle Mariners Gifts for Christmas 2026 (For Every Kind of Fan)"
 date: 2026-03-18
-lastmod: 2026-12-10
+lastmod: 2026-12-26
 description: "The best Seattle Mariners Christmas gifts in 2026 — jerseys, hats, stocking stuffers, and holiday savings for every Mariners fan on your list."
 categories: ["Gear & Gifts"]
 tags: ["gifts", "christmas", "jerseys", "gear", "fanatics", "2026"]
@@ -29,26 +29,26 @@ gift_items:
     description: "New Era 59FIFTY fitted hat in Mariners navy with the trident logo — the safe pick when you don't know their jersey size."
     brand: "New Era"
     image: "/images/gear/mariners-59fifty-fitted.jpg"
-    price: 45
-    url: "https://fanatics.93n6tx.net/MKAJYq?subId1=best-mariners-gifts-2026"
+    price: 32.49
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=9111878922&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhats%2Fmens-new-era-navy-seattle-mariners-authentic-collection-on-field-59fifty-fitted-hat%2Fo-1287%2Bt-25227717%2Bp-9111878922%2Bz-9-4199693126&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
   - name: "Mariners Ornament"
     description: "Mariners tree ornament — the most Christmas-specific gift there is; cheap, personal, and it comes out every December for years."
-    price: 20
-    url: "https://fanatics.93n6tx.net/MKAJYq?subId1=best-mariners-gifts-2026"
+    price: 19.99
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
   - name: "Mariners Tumbler"
     description: "Mariners tumbler — used daily, practical, and always appreciated."
-    price: 35
-    url: "https://fanatics.93n6tx.net/MKAJYq?subId1=best-mariners-gifts-2026"
+    price: 27.99
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4299808&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Ftailgate-and-party%2Fseattle-mariners-wincraft-30oz-morgan-stainless-steel-tumbler%2Fo-7843%2Bt-36237762%2Bd-4299808%2Bf-8118130%2Bz-8-1808720558&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
   - name: "Youth Julio Rodríguez Jersey"
     description: "Youth replica jersey of the player young fans are watching — the Christmas-morning reaction gift."
     image: "/images/gear/julio-youth-jersey.jpg"
-    price: 110
-    url: "https://fanatics.93n6tx.net/n4XGZA?subId1=best-mariners-gifts-2026"
+    price: 89.99
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3555187973&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fyouth-nike-julio-rodriguez-white-seattle-mariners-home-replica-player-jersey%2Fo-1244%2Bt-69678828%2Bp-3555187973%2Bz-9-3552035247&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
   - name: "Women's Cal Raleigh Jersey"
     description: "Women's-fit Cal Raleigh replica jersey — same player, proper fit, the current fan favorite in the women's line."
     image: "/images/gear/cal-womens-jersey.jpg"
-    price: 150
-    url: "https://fanatics.93n6tx.net/zzxE5r?subId1=best-mariners-gifts-2026"
+    price: 149.99
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355664578&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fwomens-nike-cal-raleigh-white-seattle-mariners-home-replica-player-jersey%2Fo-1289%2Bt-69445505%2Bp-1355664578%2Bz-9-238712002&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
   - name: "T-Mobile Park Game Tickets"
     description: "Tickets to a home game at T-Mobile Park — an experience, not a thing; lower level along the baselines is the sweet spot."
     url: "https://seatgeek.com/seattle-mariners-tickets?subId1=best-mariners-gifts-2026"
@@ -60,9 +60,9 @@ faq:
   - q: "What is a good Mariners gift under $25?"
     a: "Stocking stuffers: a Mariners ornament, novelty socks, or a bottle opener or keychain. Small, cheap, and fans genuinely use them."
   - q: "What do you buy a Mariners fan who already has everything?"
-    a: "Experiences and one-offs: T-Mobile Park game tickets, a personalized jersey with their name and number (3–4 week turnaround, so it won't arrive by Christmas if ordered now), or a framed Mariners photo or stadium print."
+    a: "Experiences and one-offs: T-Mobile Park game tickets, a personalized jersey with their name and number (order early — custom jerseys take 3–4 weeks), or a framed Mariners photo or stadium print."
   - q: "Where is the best place to buy Mariners gifts?"
-    a: "Fanatics — widest selection, reliable shipping, and regular promos (25% off is common through the holidays). MLB Shop runs on the same inventory."
+    a: "Fanatics — widest selection, reliable shipping, and regular rotating promo codes. MLB Shop runs on the same inventory."
 cover:
   image: "/images/gear/julio-home-jersey.jpg"
   alt: "Seattle Mariners Julio Rodríguez home jersey — a top Christmas gift pick for 2026"
@@ -73,14 +73,14 @@ Shopping for a Mariners fan at Christmas is either super easy or quietly stressf
 
 Easy if you know their jersey number preference and size. Stressful if you're buying for someone whose whole identity is the M's and you don't want to show up with a Griffey jersey when they're a die-hard Cal Raleigh fan.
 
-This guide is here to help. Updated for the 2026 holiday season with Christmas-specific picks, holiday savings, and shipping deadlines so your gift actually arrives before the 25th.
+This guide is here to help. Updated for the 2026 holiday season with Christmas-specific picks, honest prices checked against Fanatics, and holiday savings.
 
 ## Quick picks
 
 - **Best overall:** [Julio Rodríguez Mariners Jersey](https://fanatics.93n6tx.net/JkKGYq?subId1=best-mariners-gifts-2026) — replica, $120–$150
 - **For the die-hard:** [Cal Raleigh Mariners Jersey](https://fanatics.93n6tx.net/2RaEB7?subId1=best-mariners-gifts-2026) — the Big Dumper pick
-- **Best under $25:** [Mariners ornament or socks](https://fanatics.93n6tx.net/MKAJYq?subId1=best-mariners-gifts-2026) — stocking-stuffer tier
-- **Best for kids:** [Youth Julio Rodríguez Jersey](https://fanatics.93n6tx.net/n4XGZA?subId1=best-mariners-gifts-2026) — ~$110
+- **Best under $25:** [Mariners ornament set](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — stocking-stuffer tier, ~$20
+- **Best for kids:** [Youth Julio Rodríguez Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3555187973&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fyouth-nike-julio-rodriguez-white-seattle-mariners-home-replica-player-jersey%2Fo-1244%2Bt-69678828%2Bp-3555187973%2Bz-9-3552035247&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — ~$90
 - **Best experience:** [T-Mobile Park game tickets](https://seatgeek.com/seattle-mariners-tickets?subId1=best-mariners-gifts-2026) — a memory, not a thing
 
 ---
@@ -89,9 +89,9 @@ This guide is here to help. Updated for the 2026 holiday season with Christmas-s
 
 A few holiday-specific notes before the picks:
 
-- Fanatics keeps rotating holiday codes through December — check the current code at checkout.
-- **Personalized jerseys need 3–4 weeks** — ordered now, a custom name-and-number jersey won't arrive by Christmas.
-- **Standard shipping:** order this week for Christmas delivery. Don't be the person panic-buying a Cal Raleigh jersey on December 23rd.
+- Fanatics keeps rotating promo codes through the holiday season — check the current code at checkout.
+- **Personalized jerseys need 3–4 weeks** — order custom name-and-number jerseys by late November for Christmas.
+- **Standard shipping:** order by mid-December for Christmas delivery. Don't be the person panic-buying a Cal Raleigh jersey on December 23rd.
 
 ---
 
@@ -138,7 +138,7 @@ If the person grew up in the Randy Johnson era, the teal throwback cap delivers 
 ### City Connect Hat
 The Mariners' City Connect gear — inspired by Pacific Northwest aesthetics — has been a fan favorite for something a bit different from standard navy.
 
-👉 **[Shop Mariners Hats on Fanatics](https://fanatics.93n6tx.net/MKAJYq?subId1=best-mariners-gifts-2026)**
+👉 **[New Era 59FIFTY Fitted Hat — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=9111878922&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhats%2Fmens-new-era-navy-seattle-mariners-authentic-collection-on-field-59fifty-fitted-hat%2Fo-1287%2Bt-25227717%2Bp-9111878922%2Bz-9-4199693126&intsrc=APIG_5042&subId1=best-mariners-gifts-2026)**
 
 ---
 
@@ -151,7 +151,7 @@ The stocking is where Mariners Christmas gifts get fun. Small, cheap, and fans g
 - **Mariners Ornament** — A tree ornament is the most Christmas-specific Mariners gift there is
 - **Mariners Coffee Mug** — The 15oz ceramic mugs run about $30, but watch for Black Friday drops under $25
 
-👉 **[Shop Stocking Stuffers on Fanatics](https://fanatics.93n6tx.net/MKAJYq?subId1=best-mariners-gifts-2026)**
+👉 **[Mariners 3-Pack Ornament Set — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=best-mariners-gifts-2026)**
 
 ---
 
@@ -164,7 +164,7 @@ Not every gift needs to be a jersey:
 - **Mariners T-Shirt** — Look for 47 Brand soft-style tees; avoid the cheap generic ones that pill immediately
 - **Mariners Hoodie** — A navy Mariners hoodie is the most-worn piece of gear most fans own
 
-👉 **[Shop Mariners Gifts Under $50](https://fanatics.93n6tx.net/MKAJYq?subId1=best-mariners-gifts-2026)**
+👉 **[Mariners Tumbler — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4299808&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Ftailgate-and-party%2Fseattle-mariners-wincraft-30oz-morgan-stainless-steel-tumbler%2Fo-7843%2Bt-36237762%2Bd-4299808%2Bf-8118130%2Bz-8-1808720558&intsrc=APIG_5042&subId1=best-mariners-gifts-2026)**
 
 ---
 
@@ -177,7 +177,7 @@ Kids grow fast and Mariners fans train them early.
 - **Mariners Backpack** — Practical, used constantly, available on Fanatics
 - **Youth Baseball Glove** — Pair a Rawlings or Wilson glove in navy with a Mariners hat for a full starter-pack gift
 
-👉 **[Shop Kids Mariners Gear](https://fanatics.93n6tx.net/n4XGZA?subId1=best-mariners-gifts-2026)**
+👉 **[Youth Julio Rodríguez Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3555187973&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fyouth-nike-julio-rodriguez-white-seattle-mariners-home-replica-player-jersey%2Fo-1244%2Bt-69678828%2Bp-3555187973%2Bz-9-3552035247&intsrc=APIG_5042&subId1=best-mariners-gifts-2026)**
 
 ---
 
@@ -193,7 +193,7 @@ The most experiential gift you can give. A home game — especially with good se
 👉 **[Find Mariners Tickets on SeatGeek](https://seatgeek.com/seattle-mariners-tickets?subId1=best-mariners-gifts-2026)**
 
 ### Personalized Mariners Jersey
-Fanatics lets you put a custom name and number on a Mariners jersey. Turnaround is usually 3–4 weeks, so ordered in mid-December it won't arrive by Christmas.
+Fanatics lets you put a custom name and number on a Mariners jersey. Turnaround is usually 3–4 weeks, so order by late November if it's a Christmas gift.
 
 ### Framed Mariners Photo or Print
 A framed photo of Griffey's swing or a stadium print of T-Mobile Park is the kind of gift that ends up on a wall for years. Great options on Etsy from independent sellers.
@@ -210,7 +210,7 @@ Most "best Mariners gifts" guides default to men's jerseys. The women's gear sel
 
 ![Cal Raleigh Women's Mariners Jersey](/images/gear/cal-womens-jersey.jpg)
 
-👉 **[Shop Women's Mariners Gear](https://fanatics.93n6tx.net/zzxE5r?subId1=best-mariners-gifts-2026)**
+👉 **[Women's Cal Raleigh Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355664578&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fwomens-nike-cal-raleigh-white-seattle-mariners-home-replica-player-jersey%2Fo-1289%2Bt-69445505%2Bp-1355664578%2Bz-9-238712002&intsrc=APIG_5042&subId1=best-mariners-gifts-2026)**
 
 ---
 
@@ -218,7 +218,7 @@ Most "best Mariners gifts" guides default to men's jerseys. The women's gear sel
 
 | Occasion | Best Pick | Budget |
 |----------|-----------|--------|
-| Christmas (adult) | Julio or Cal jersey — buy with a holiday code | $90–$130 on sale |
+| Christmas (adult) | Julio or Cal jersey — buy with a rotating code | $90–$130 on sale |
 | Christmas (kid) | Youth jersey + hat | $80–$100 |
 | Stocking | Ornament, socks, or keychain | Under $25 |
 | Birthday (adult) | Julio or Cal jersey | $130–$150 |
@@ -229,25 +229,23 @@ Most "best Mariners gifts" guides default to men's jerseys. The women's gear sel
 
 ## Holiday Deals — What to Know Now
 
-This is the part that saves you real money. Fanatics keeps rotating holiday codes through December — check the current code at checkout.
+This is the part that saves you real money. Fanatics keeps rotating promo codes through the holiday season — check the current code at checkout.
 
-A ~$150 Julio jersey comes to roughly $105 with a 30%-off code (check the current code — list prices move during sale weeks). Clearance items are already marked down on top of that. Prices below are list prices — check Fanatics for the current code before buying.
+A ~$150 Julio jersey comes to roughly $105 with a 30%-off code (check the current code — list prices move during sale weeks). Clearance items are already marked down on top of that.
 
 The playbook:
 
 1. **Decide what you're buying now** (this guide exists for a reason).
-2. **Buy with a live code** — Fanatics rotates holiday codes through December. The deepest cuts were Black Friday week, so don't wait for a better code than the one running now.
+2. **Buy with a live code** — the deepest cuts run Black Friday week; the rest of the season, don't wait for a better code than the one running now.
 3. **Check the gift guide on Fanatics directly** — their holiday gift sections get updated with exclusive bundles.
 
-Bonus: Target is running a Fanatics $100 eGift Card + $20 Target Gift Card deal this week if you'd rather give a gift card.
-
-*Promo checked December 4, 2026. Prices are estimates — check the current price on Fanatics before buying.*
+*Prices checked December 26, 2026. Sale prices move — check the current price on Fanatics before buying.*
 
 ---
 
 ## Where to Buy
 
-**Fanatics** is the main recommendation — widest selection, reliable shipping, regular 25% off promos. **MLB Shop** runs on the same inventory. The **T-Mobile Park team store** has some exclusive items worth browsing if you're at a game.
+**Fanatics** is the main recommendation — widest selection, reliable shipping, regular rotating promo codes. **MLB Shop** runs on the same inventory. The **T-Mobile Park team store** has some exclusive items worth browsing if you're at a game.
 
 When in doubt: Julio Rodríguez, navy, whatever format fits your budget. And buy it in November.
 
@@ -269,11 +267,11 @@ Stocking stuffers: a Mariners ornament, novelty socks, or a bottle opener or key
 
 ### What do you buy a Mariners fan who already has everything?
 
-Experiences and one-offs: T-Mobile Park game tickets, a personalized jersey with their name and number (3–4 week turnaround, so it won't arrive by Christmas if ordered now), or a framed Mariners photo or stadium print.
+Experiences and one-offs: T-Mobile Park game tickets, a personalized jersey with their name and number (order early — custom jerseys take 3–4 weeks), or a framed Mariners photo or stadium print.
 
 ### Where is the best place to buy Mariners gifts?
 
-Fanatics — widest selection, reliable shipping, and regular promos (25% off is common, 35% off during Black Friday week). MLB Shop runs on the same inventory.
+Fanatics — widest selection, reliable shipping, and regular rotating promo codes (deepest during Black Friday week). MLB Shop runs on the same inventory.
 
 Go M's. ⚾
 
