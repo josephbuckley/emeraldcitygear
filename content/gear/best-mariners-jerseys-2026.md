@@ -1,6 +1,7 @@
 ﻿---
 title: "The Best Seattle Mariners Jerseys to Buy in 2026"
 date: 2026-03-18
+lastmod: 2026-12-28
 description: "The best Seattle Mariners jerseys to buy in 2026 — current players, retro legends, women's and kids options. Honest picks from a real fan."
 categories: ["Gear & Gifts"]
 tags: ["jerseys", "gear", "Fanatics", "2026"]
@@ -15,7 +16,7 @@ I've bought more Mariners jerseys than I should probably admit to, across multip
 This is the first question, and most fans should know the answer before they spend a dollar.
 
 ### Replica Jerseys (Coolbase / Replica)
-- **Price:** ~$90–130
+- **Price:** ~$90–150
 - **What they are:** Fan-grade jerseys made from lighter, more comfortable polyester. The numbers and names are heat-applied or tackle-twill depending on the tier.
 - **Best for:** 99% of fans. You're wearing this to the ballpark, to a bar, around the house. Get the replica.
 
@@ -40,19 +41,19 @@ Whether you're buying replica or authentic, check for:
 
 The face of the franchise. J-Rod jerseys are the top seller and for good reason — this is the guy you're betting the next decade on. The home white with navy #44 is clean. If you're buying one current-player jersey and don't have one yet, this is the one.
 
-👉 **[Julio Rodríguez Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/JkKGYq?subId1=best-mariners-jerseys-2026)**
+👉 **[Julio Rodríguez Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=best-mariners-jerseys-2026)**
 
 ### Cal Raleigh — #29
 
 "Big Dumper" is legitimately beloved in Seattle. Raleigh's jersey has become one of the signature picks for fans who want the underrated gem rather than the obvious choice — but it's not underrated anymore, it's just correct. The alternate navy jersey with Cal Raleigh on the back looks excellent.
 
-👉 **[Cal Raleigh Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/2RaEB7?subId1=best-mariners-jerseys-2026)**
+👉 **[Cal Raleigh Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=best-mariners-jerseys-2026)**
 
 ### Ken Griffey Jr. — Retro #24
 
 The greatest Mariner. The Hall of Famer. The man whose poster was on more Seattle bedroom walls than anyone in franchise history. A Griffey retro jersey isn't just a jersey — it's a piece of Mariners identity. Everyone in your section will recognize it. Everyone over 30 will have a feeling about it.
 
-Fanatics carries the white cooperstown replica — clean, classic, and the right choice for most fans. If you specifically want a teal throwback, Mitchell & Ness is the place to look for the premium authentic version.
+Fanatics carries the white home replica — clean, classic, and the right choice for most fans. If you specifically want a teal throwback, Mitchell & Ness is the place to look for the premium authentic version.
 
 👉 **[Ken Griffey Jr. Mariners Throwback Jersey — Fanatics](https://fanatics.93n6tx.net/en19xO?subId1=best-mariners-jerseys-2026)**
 
@@ -60,7 +61,7 @@ Fanatics carries the white cooperstown replica — clean, classic, and the right
 
 Edgar is the greatest designated hitter in baseball history and a Hall of Famer. His jersey is a statement: you've been watching long enough to know what the 1995 double meant. If you want to represent the real history of this franchise, Edgar delivers.
 
-👉 **[Edgar Martinez Mariners Throwback Jersey — Fanatics](https://fanatics.93n6tx.net/MKAJYq?subId1=best-mariners-jerseys-2026)**
+👉 **[Edgar Martinez Mariners Throwback Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3599485&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fedgar-martinez-seattle-mariners-nike-home-cooperstown-collection-replica-player-jersey-white%2Fo-3476%2Bt-924533399%2Bd-86448912%2Bf-6283713%2Bz-9-941329096&intsrc=APIG_5042&subId1=best-mariners-jerseys-2026)**
 
 ### Randy Johnson — Retro #51
 
@@ -110,7 +111,7 @@ Here's the honest breakdown:
 
 The City Connect jerseys tend to run out during the season and don't always get restocked. If you want one, don't wait.
 
-👉 **[Mariners City Connect Jersey — Fanatics](https://fanatics.93n6tx.net/GbKekE?subId1=best-mariners-jerseys-2026)**
+👉 **[Mariners City Connect Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=7999844789&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fmens-nike-royal-seattle-mariners-city-connect-replica-jersey%2Fo-3443%2Bt-47225561%2Bp-7999844789%2Bz-9-2399876313&intsrc=APIG_5042&subId1=best-mariners-jerseys-2026)**
 
 👉 **[Mariners City Connect Jersey — MLB Shop](https://www.mlbshop.com/seattle-mariners/city-connect)**
 
@@ -164,9 +165,9 @@ Stick to Fanatics, MLB Shop, or the T-Mobile Park team store. If the price seems
 |--------|------|----------|--------------|
 | J-Rod #44 | Current player replica | Every fan, first jersey | Fanatics |
 | Cal Raleigh #29 | Current player replica | The true believers | Fanatics |
-| Griffey #24 (white) | Cooperstown throwback | Everyone — safest pick | Fanatics |
+| Griffey #24 (white) | Home replica | Everyone — safest pick | Fanatics |
 | Griffey #24 (teal) | Cooperstown throwback | Teal era purists | Mitchell & Ness |
-| Edgar Martinez #11 | Cooperstown throwback | 1995 faithful | MLB Shop |
+| Edgar Martinez #11 | Cooperstown throwback | 1995 faithful | Fanatics |
 | Randy Johnson #51 | Cooperstown throwback | Big Unit fans | MLB Shop |
 | City Connect | Current alternate | Bold design fans | Fanatics |
 | Women's Griffey | Women's throwback | Best women's option | Fanatics |

@@ -76,9 +76,9 @@ Friday nights at T-Mobile hit different. The crowd is electric, the pre-game ene
 
 If you're heading to T-Mobile, you need to look the part. A few options depending on how you roll:
 
-- **[Cal Raleigh jersey](https://fanatics.93n6tx.net/2RaEB7)** — the man is having a historic career. Rep it.
-- **[Julio Rodríguez jersey](https://fanatics.93n6tx.net/JkKGYq)** — J-Rod is the face of the future. This one never goes out of style.
-- **[City Connect jersey](https://fanatics.93n6tx.net/GbKekE)** — Seattle's alternate unis are clean. Stand out from the sea of navy.
+- **[Cal Raleigh jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=rangers-series-preview-april-17-2026)** — the man is having a historic career. Rep it.
+- **[Julio Rodríguez jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=rangers-series-preview-april-17-2026)** — J-Rod is the face of the future. This one never goes out of style.
+- **[City Connect jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=7999844789&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fmens-nike-royal-seattle-mariners-city-connect-replica-jersey%2Fo-3443%2Bt-47225561%2Bp-7999844789%2Bz-9-2399876313&intsrc=APIG_5042&subId1=rangers-series-preview-april-17-2026)** — Seattle's alternate unis are clean. Stand out from the sea of navy.
 - **[Browse all Mariners jerseys](https://fanatics.93n6tx.net/MKAJYq)** — see the full selection and find your fit.
 
 Whether you're going yourself or shopping for someone who is, game day gear makes the experience.

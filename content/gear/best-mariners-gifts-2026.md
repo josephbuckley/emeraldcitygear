@@ -1,7 +1,7 @@
 ---
 title: "The Best Seattle Mariners Gifts for Christmas 2026 (For Every Kind of Fan)"
 date: 2026-03-18
-lastmod: 2026-12-26
+lastmod: 2026-12-28
 description: "The best Seattle Mariners Christmas gifts in 2026 — jerseys, hats, stocking stuffers, and holiday savings for every Mariners fan on your list."
 categories: ["Gear & Gifts"]
 tags: ["gifts", "christmas", "jerseys", "gear", "fanatics", "2026"]
@@ -12,18 +12,18 @@ gift_items:
     description: "Nike home replica jersey of the face of the franchise — the most popular jersey in the Mariners store, and the safest Christmas pick."
     brand: "Nike"
     image: "/images/gear/julio-home-jersey.jpg"
-    price: 150
-    url: "https://fanatics.93n6tx.net/JkKGYq?subId1=best-mariners-gifts-2026"
+    price: 134.99
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
   - name: "Cal Raleigh Nike Home Replica Jersey"
     description: "Nike home replica jersey for the ninth-inning hero — Big Dumper gear flies off the shelves after every walk-off."
     brand: "Nike"
     image: "/images/gear/cal-home-jersey.jpg"
-    price: 175
-    url: "https://fanatics.93n6tx.net/2RaEB7?subId1=best-mariners-gifts-2026"
-  - name: "Ken Griffey Jr. Cooperstown Replica Jersey"
-    description: "White Cooperstown replica jersey — the retro pick that never misses for fans who grew up on '90s Mariners baseball."
+    price: 134.99
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
+  - name: "Ken Griffey Jr. Home Replica Jersey"
+    description: "White home replica jersey — the retro pick that never misses for fans who grew up on '90s Mariners baseball."
     image: "/images/gear/griffey-home-jersey.jpg"
-    price: 140
+    price: 149.99
     url: "https://fanatics.93n6tx.net/en19xO?subId1=best-mariners-gifts-2026"
   - name: "New Era 59FIFTY Fitted Hat"
     description: "New Era 59FIFTY fitted hat in Mariners navy with the trident logo — the safe pick when you don't know their jersey size."
@@ -77,8 +77,8 @@ This guide is here to help. Updated for the 2026 holiday season with Christmas-s
 
 ## Quick picks
 
-- **Best overall:** [Julio Rodríguez Mariners Jersey](https://fanatics.93n6tx.net/JkKGYq?subId1=best-mariners-gifts-2026) — replica, $120–$150
-- **For the die-hard:** [Cal Raleigh Mariners Jersey](https://fanatics.93n6tx.net/2RaEB7?subId1=best-mariners-gifts-2026) — the Big Dumper pick
+- **Best overall:** [Julio Rodríguez Mariners Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — replica, $120–$150
+- **For the die-hard:** [Cal Raleigh Mariners Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — the Big Dumper pick
 - **Best under $25:** [Mariners ornament set](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — stocking-stuffer tier, ~$20
 - **Best for kids:** [Youth Julio Rodríguez Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3555187973&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fyouth-nike-julio-rodriguez-white-seattle-mariners-home-replica-player-jersey%2Fo-1244%2Bt-69678828%2Bp-3555187973%2Bz-9-3552035247&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — ~$90
 - **Best experience:** [T-Mobile Park game tickets](https://seatgeek.com/seattle-mariners-tickets?subId1=best-mariners-gifts-2026) — a memory, not a thing
@@ -107,15 +107,15 @@ If you're buying for a fan who follows the current roster, two names dominate:
 
 ![Julio Rodríguez Nike Home Replica Jersey](/images/gear/julio-home-jersey.jpg)
 
-👉 **[Julio Rodríguez Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/JkKGYq?subId1=best-mariners-gifts-2026)**
+👉 **[Julio Rodríguez Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=best-mariners-gifts-2026)**
 
 **Cal Raleigh** — Big Dumper has one of the most enthusiastic fan bases on the roster. The "Big Dumper" nickname has taken on a life of its own, and his gear flies off the shelves after every walk-off.
 
-👉 **[Cal Raleigh Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/2RaEB7?subId1=best-mariners-gifts-2026)**
+👉 **[Cal Raleigh Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=best-mariners-gifts-2026)**
 
 ### The Retro Pick: Ken Griffey Jr.
 
-You can't go wrong with Griffey. Fanatics carries the white Cooperstown replica — clean and classic. If you want the teal throwback, Mitchell & Ness is where to look.
+You can't go wrong with Griffey. Fanatics carries the white home replica — clean and classic. If you want the teal throwback, Mitchell & Ness is where to look.
 
 👉 **[Ken Griffey Jr. Mariners Jersey — Fanatics](https://fanatics.93n6tx.net/en19xO?subId1=best-mariners-gifts-2026)**
 
@@ -231,7 +231,7 @@ Most "best Mariners gifts" guides default to men's jerseys. The women's gear sel
 
 This is the part that saves you real money. Fanatics keeps rotating promo codes through the holiday season — check the current code at checkout.
 
-A ~$150 Julio jersey comes to roughly $105 with a 30%-off code (check the current code — list prices move during sale weeks). Clearance items are already marked down on top of that.
+A ~$135 Julio jersey comes to roughly $95 with a 30%-off code (check the current code — list prices move during sale weeks). Clearance items are already marked down on top of that.
 
 The playbook:
 

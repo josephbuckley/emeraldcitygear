@@ -19,7 +19,7 @@ On Tuesday night, March 31st, **Big Cat** delivered a walk-off single in the nin
 
 Let's be real: when the game is on the line, there's no one in the Mariners lineup you'd rather see dig in. Cal Raleigh has been the heartbeat of this team for years now, and he's already announced himself in 2026 in the best possible way.
 
-The walk-off Monday (off the bench, no less) and then tonight's game-winner in the ninth — it's the kind of start that gets the fanbase buzzing and the rest of the AL West paying attention. If you've been thinking about picking up a [Cal Raleigh jersey](https://fanatics.93n6tx.net/2RaEB7?subId1=cal-raleigh-walkoff-yankees-series-preview-april-2026), his first week of the season is making a compelling case.
+The walk-off Monday (off the bench, no less) and then tonight's game-winner in the ninth — it's the kind of start that gets the fanbase buzzing and the rest of the AL West paying attention. If you've been thinking about picking up a [Cal Raleigh jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=cal-raleigh-walkoff-yankees-series-preview-april-2026), his first week of the season is making a compelling case.
 
 ## Logan Gilbert and Luis Castillo: The Rotation Is Already Rolling
 
@@ -59,7 +59,7 @@ The A's are back in Oakland's good graces after their Vegas detour, but they're 
 
 It's early, obviously. But there's a calm confidence to this Mariners team that feels different. They're not swinging for the fences every at-bat. They're not panicking when the offense is quiet. They grind, they pitch, and they find a way — and now they've got Cal Raleigh to bail them out when the game is on the line.
 
-After years of playoff teases, the 2026 Mariners have legitimate AL pennant expectations. The rotation is deep, the lineup has real weapons in [Julio Rodríguez](https://fanatics.93n6tx.net/JkKGYq?subId1=cal-raleigh-walkoff-yankees-series-preview-april-2026), Randy Arozarena, Josh Naylor, and Raleigh, and Dan Wilson looks comfortable as the guy in the dugout.
+After years of playoff teases, the 2026 Mariners have legitimate AL pennant expectations. The rotation is deep, the lineup has real weapons in [Julio Rodríguez](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=cal-raleigh-walkoff-yankees-series-preview-april-2026), Randy Arozarena, Josh Naylor, and Raleigh, and Dan Wilson looks comfortable as the guy in the dugout.
 
 Two games in, 2-0. Seattle is doing exactly what it was supposed to do.
 

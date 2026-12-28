@@ -41,7 +41,7 @@ If you haven't watched Munoz close out a game in person, add it to your bucket l
 
 **Big Dumper** hit 60 home runs in 2025. Sixty. He's one of the most dangerous power hitters in baseball right now, and T-Mobile Park's left field is a short porch that has a way of turning good swings into great memories. If you want to catch a Raleigh bomb in person — this series is as good a shot as any.
 
-If you want to rep the catcher who's rewriting Mariners franchise history, [grab a Cal Raleigh jersey](https://fanatics.93n6tx.net/2RaEB7) before the series.
+If you want to rep the catcher who's rewriting Mariners franchise history, [grab a Cal Raleigh jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=astros-series-preview-april-2026) before the series.
 
 ### Cole Young Is Turning Heads
 
@@ -78,8 +78,8 @@ Don't wait on this one. The Mariners are coming off a division title, the Astros
 
 Going to the ballpark? Look the part.
 
-- 🧢 [Julio Rodríguez jersey](https://fanatics.93n6tx.net/JkKGYq) — the face of the franchise
-- 🥎 [Cal Raleigh jersey](https://fanatics.93n6tx.net/2RaEB7) — for the Big Dumper faithful
+- 🧢 [Julio Rodríguez jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=astros-series-preview-april-2026) — the face of the franchise
+- 🥎 [Cal Raleigh jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=astros-series-preview-april-2026) — for the Big Dumper faithful
 - 👗 [Women's Mariners jerseys](https://fanatics.93n6tx.net/zzxE5r) — sharp looks for the whole crew
 - 👦 [Kids jerseys](https://fanatics.93n6tx.net/n4XGZA) — bring the next generation into the fold
 - 🔵 [Browse all Mariners jerseys](https://fanatics.93n6tx.net/MKAJYq)

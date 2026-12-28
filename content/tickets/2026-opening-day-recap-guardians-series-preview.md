@@ -55,9 +55,9 @@ Those games are going to be electric. T-Mobile Park against the Yankees is exact
 
 A few storylines worth tracking as the season kicks off:
 
-**Cal Raleigh's bat.** "Big Dumper" had an MVP-caliber season last year and is one of the best catchers in the game. When Raleigh is locked in, the whole lineup feels different. Want to rep him this season? [His jersey](https://fanatics.93n6tx.net/2RaEB7?subId1=2026-opening-day-recap-guardians-series-preview) is worth every penny.
+**Cal Raleigh's bat.** "Big Dumper" had an MVP-caliber season last year and is one of the best catchers in the game. When Raleigh is locked in, the whole lineup feels different. Want to rep him this season? [His jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=2026-opening-day-recap-guardians-series-preview) is worth every penny.
 
-**Julio Rodríguez's ascent.** J-Rod is in his prime and building toward superstar status. He's the face of this franchise and the guy who can single-handedly change a game. [Grab his jersey](https://fanatics.93n6tx.net/JkKGYq?subId1=2026-opening-day-recap-guardians-series-preview) and wear it proudly at the park.
+**Julio Rodríguez's ascent.** J-Rod is in his prime and building toward superstar status. He's the face of this franchise and the guy who can single-handedly change a game. [Grab his jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=2026-opening-day-recap-guardians-series-preview) and wear it proudly at the park.
 
 **The young guns.** Cole Young looked impressive all spring. **JJ Wetherholt** made the Opening Day roster straight out of prospect status. The Mariners have real talent developing in this system, and 2026 might be the year it starts showing up in the box score consistently.
 

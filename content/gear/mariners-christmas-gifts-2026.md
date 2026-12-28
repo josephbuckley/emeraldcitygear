@@ -1,7 +1,7 @@
 ---
 title: "14 Seattle Mariners Christmas Gifts for 2026"
 date: 2026-10-06
-lastmod: 2026-12-26
+lastmod: 2026-12-28
 description: "The 2026 Seattle Mariners Christmas gift guide — 14 gift ideas for every budget, with honest prices and holiday savings."
 categories: ["Gear & Gifts"]
 tags: ["gifts", "christmas", "holiday", "fanatics", "2026"]
@@ -11,18 +11,18 @@ gift_items:
     description: "Nike home replica jersey of the face of the franchise — the most popular jersey in the Mariners store, and the safest Christmas pick."
     brand: "Nike"
     image: "/images/gear/julio-home-jersey.jpg"
-    price: 150
-    url: "https://fanatics.93n6tx.net/JkKGYq?subId1=mariners-christmas-gifts-2026"
+    price: 134.99
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026"
   - name: "Cal Raleigh Nike Home Replica Jersey"
     description: "Nike home replica jersey for the ninth-inning hero — Big Dumper gear flies off the shelves after every walk-off."
     brand: "Nike"
     image: "/images/gear/cal-home-jersey.jpg"
-    price: 175
-    url: "https://fanatics.93n6tx.net/2RaEB7?subId1=mariners-christmas-gifts-2026"
-  - name: "Ken Griffey Jr. Cooperstown Replica Jersey"
-    description: "White Cooperstown replica jersey — the retro pick that never misses for fans who grew up on '90s Mariners baseball."
+    price: 134.99
+    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026"
+  - name: "Ken Griffey Jr. Home Replica Jersey"
+    description: "White home replica jersey — the retro pick that never misses for fans who grew up on '90s Mariners baseball."
     image: "/images/gear/griffey-home-jersey.jpg"
-    price: 140
+    price: 149.99
     url: "https://fanatics.93n6tx.net/en19xO?subId1=mariners-christmas-gifts-2026"
   - name: "New Era 59FIFTY Fitted Hat"
     description: "New Era 59FIFTY fitted hat in Mariners navy with the trident logo — the safe pick when you don't know their jersey size."
@@ -77,9 +77,9 @@ gift_items:
     url: "https://seatgeek.com/seattle-mariners-tickets?subId1=mariners-christmas-gifts-2026"
 faq:
   - q: "What is the best Christmas gift for a Mariners fan?"
-    a: "A replica jersey of a current star is the safest pick. The Julio Rodríguez Nike home replica (about $150) is the most popular choice; the Cal Raleigh replica (about $175) is the pick for fans who live for the ninth inning."
+    a: "A replica jersey of a current star is the safest pick. The Julio Rodríguez Nike home replica (about $135) is the most popular choice; the Cal Raleigh replica (about $135) is the pick for fans who live for the ninth inning."
   - q: "How much does a Cal Raleigh jersey cost?"
-    a: "The Nike home replica is about $175 at list price. Fanatics runs rotating holiday codes — check the current code at checkout for the sale price."
+    a: "The Nike home replica is about $135 at list price. Fanatics runs rotating holiday codes — check the current code at checkout for the sale price."
   - q: "What Mariners gift works for a fan who already has a jersey?"
     a: "A navy Mariners hoodie (about $80) or the City Connect jersey (about $140) — different enough from the standard home jersey, and both get worn constantly. Game tickets are the experience option."
   - q: "What Mariners gift works if I don't know their size?"
@@ -97,33 +97,33 @@ Christmas shopping for a Mariners fan shouldn't require a scouting report. Here'
 
 ## Quick picks
 
-- **Best overall:** [Julio Rodríguez Nike Home Replica Jersey](https://fanatics.93n6tx.net/JkKGYq?subId1=mariners-christmas-gifts-2026) — ~$150
-- **For the die-hard:** [Cal Raleigh Nike Home Replica Jersey](https://fanatics.93n6tx.net/2RaEB7?subId1=mariners-christmas-gifts-2026) — ~$175
+- **Best overall:** [Julio Rodríguez Nike Home Replica Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$135
+- **For the die-hard:** [Cal Raleigh Nike Home Replica Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$135
 - **Best under $50:** [New Era 59FIFTY Fitted Hat](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=9111878922&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhats%2Fmens-new-era-navy-seattle-mariners-authentic-collection-on-field-59fifty-fitted-hat%2Fo-1287%2Bt-25227717%2Bp-9111878922%2Bz-9-4199693126&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$32 on sale
 - **Best stocking stuffer:** [Mariners Ornament Set](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$20
 - **Best for kids:** [Youth Julio Rodríguez Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3555187973&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fyouth-nike-julio-rodriguez-white-seattle-mariners-home-replica-player-jersey%2Fo-1244%2Bt-69678828%2Bp-3555187973%2Bz-9-3552035247&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$90
 
 ---
 
-## 1. Julio Rodríguez Nike Home Replica Jersey — ~$150
+## 1. Julio Rodríguez Nike Home Replica Jersey — ~$135
 
 The single safest Mariners Christmas gift. Julio is the face of the franchise, the navy home jersey is iconic, and replica (not authentic) is the right call for 95% of gift recipients.
 
 ![Julio Rodríguez Nike Home Replica Jersey](/images/gear/julio-home-jersey.jpg)
 
-👉 **[Julio Rodríguez Jersey — Fanatics](https://fanatics.93n6tx.net/JkKGYq?subId1=mariners-christmas-gifts-2026)**
+👉 **[Julio Rodríguez Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026)**
 
-## 2. Cal Raleigh Nike Home Replica Jersey — ~$175
+## 2. Cal Raleigh Nike Home Replica Jersey — ~$135
 
 Big Dumper. The nickname alone sells it, and Cal's walk-off heroics made his gear the hottest seller on the roster. If the person on your list yells at the TV during ninth innings, this is the one.
 
 ![Cal Raleigh Nike Home Replica Jersey](/images/gear/cal-home-jersey.jpg)
 
-👉 **[Cal Raleigh Jersey — Fanatics](https://fanatics.93n6tx.net/2RaEB7?subId1=mariners-christmas-gifts-2026)**
+👉 **[Cal Raleigh Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026)**
 
-## 3. Ken Griffey Jr. Cooperstown Replica Jersey — ~$140
+## 3. Ken Griffey Jr. Home Replica Jersey — ~$150
 
-The retro pick that never misses. If your gift recipient grew up on '90s Mariners baseball, a Griffey jersey hits different than anything current-roster. The white Cooperstown replica is the clean classic.
+The retro pick that never misses. If your gift recipient grew up on '90s Mariners baseball, a Griffey jersey hits different than anything current-roster. The white home replica is the clean classic.
 
 👉 **[Griffey Jersey — Fanatics](https://fanatics.93n6tx.net/en19xO?subId1=mariners-christmas-gifts-2026)**
 
@@ -222,11 +222,11 @@ The experiential gift. Opening Day 2027 tickets go on sale in the offseason, and
 
 ### What is the best Christmas gift for a Mariners fan?
 
-A replica jersey of a current star is the safest pick. The Julio Rodríguez Nike home replica (about $150) is the most popular choice; the Cal Raleigh replica (about $175) is the pick for fans who live for the ninth inning.
+A replica jersey of a current star is the safest pick. The Julio Rodríguez Nike home replica (about $135) is the most popular choice; the Cal Raleigh replica (about $135) is the pick for fans who live for the ninth inning.
 
 ### How much does a Cal Raleigh jersey cost?
 
-The Nike home replica is about $175 at list price. Fanatics runs rotating holiday codes — check the current code at checkout for the sale price.
+The Nike home replica is about $135 at list price. Fanatics runs rotating holiday codes — check the current code at checkout for the sale price.
 
 ### What Mariners gift works for a fan who already has a jersey?
 

@@ -44,13 +44,13 @@ This Astros series is a gut check for the rotation. Houston isn't the 100-win ju
 
 The home crowd at T-Mobile has a way of charging him up. If you're going to a game this weekend, don't sleep on the possibility of watching J-Rod do something that makes you forget the losing streak entirely.
 
-If you've been waiting to get the man's jersey, now's a perfect time — the [Julio Rodríguez jersey](https://fanatics.93n6tx.net/JkKGYq) is one of the best-sellers in the Northwest for a reason.
+If you've been waiting to get the man's jersey, now's a perfect time — the [Julio Rodríguez jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=mariners-astros-series-preview-april-2026) is one of the best-sellers in the Northwest for a reason.
 
 ### Cal Raleigh Behind the Plate
 
 **Cal "Big Dumper" Raleigh** continues to be the heart and soul of this ballclub. The catcher who hit his way into franchise legend with walk-off heroics in recent seasons remains one of the most beloved players in the clubhouse and in Seattle. He's a rock defensively, and when he gets hot with the bat, this team is genuinely dangerous.
 
-If you want to rep the guy who Seattle fans will be talking about for decades, the [Cal Raleigh jersey](https://fanatics.93n6tx.net/2RaEB7) belongs in your rotation.
+If you want to rep the guy who Seattle fans will be talking about for decades, the [Cal Raleigh jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=mariners-astros-series-preview-april-2026) belongs in your rotation.
 
 ## Why You Should Be There
 
@@ -70,4 +70,4 @@ Let's go, Mariners. 🧢
 
 ---
 
-*Need gear before the series? Browse the [full Mariners jersey collection](https://fanatics.93n6tx.net/MKAJYq) or grab the team's [City Connect jersey](https://fanatics.93n6tx.net/GbKekE) for a fresh look heading into the homestand.*
+*Need gear before the series? Browse the [full Mariners jersey collection](https://fanatics.93n6tx.net/MKAJYq) or grab the team's [City Connect jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=7999844789&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fmens-nike-royal-seattle-mariners-city-connect-replica-jersey%2Fo-3443%2Bt-47225561%2Bp-7999844789%2Bz-9-2399876313&intsrc=APIG_5042&subId1=mariners-astros-series-preview-april-2026) for a fresh look heading into the homestand.*

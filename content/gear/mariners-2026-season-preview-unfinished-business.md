@@ -28,11 +28,11 @@ The Mariners didn't blow it up after the ALCS loss. Why would they? This is the 
 
 **Julio Rodríguez** is 23 years old and already a franchise cornerstone. After two seasons of learning the big leagues, his power stroke came into focus last year — and this season, he's expected to take another step. J-Rod is the reason you buy a jersey and keep wearing it for the next ten years.
 
-👉 **[Julio Rodríguez Jersey — Fanatics](https://fanatics.93n6tx.net/JkKGYq?subId1=mariners-2026-season-preview-unfinished-business)**
+👉 **[Julio Rodríguez Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=mariners-2026-season-preview-unfinished-business)**
 
 **Cal Raleigh** hit 60 home runs in 2025. Sixty. He won a Gold Glove, he was the emotional engine of the playoff run, and he's coming back from the World Baseball Classic ready to go. The man nicknamed "Big Dumper" is firmly in the conversation for best catcher in baseball.
 
-👉 **[Cal Raleigh Jersey — Fanatics](https://fanatics.93n6tx.net/2RaEB7?subId1=mariners-2026-season-preview-unfinished-business)**
+👉 **[Cal Raleigh Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=mariners-2026-season-preview-unfinished-business)**
 
 Both are locked up long-term. Both are still improving. That's not a foundation — that's a dynasty in the making.
 
@@ -90,8 +90,8 @@ The unfinished business is still unfinished. Go get it.
 
 If you're showing up Thursday — or watching from your couch with the right jersey on — here's what to grab:
 
-- 🎽 **[Julio Rodríguez Jersey](https://fanatics.93n6tx.net/JkKGYq?subId1=mariners-2026-season-preview-unfinished-business)** — The face of the franchise
-- 🎽 **[Cal Raleigh Jersey](https://fanatics.93n6tx.net/2RaEB7?subId1=mariners-2026-season-preview-unfinished-business)** — The heart of the team
+- 🎽 **[Julio Rodríguez Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=mariners-2026-season-preview-unfinished-business)** — The face of the franchise
+- 🎽 **[Cal Raleigh Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=mariners-2026-season-preview-unfinished-business)** — The heart of the team
 - 🎽 **[Ken Griffey Jr. Throwback](https://fanatics.93n6tx.net/en19xO?subId1=mariners-2026-season-preview-unfinished-business)** — Honor the 50 years
 - 🎽 **[All Mariners Jerseys — Fanatics](https://fanatics.93n6tx.net/MKAJYq?subId1=mariners-2026-season-preview-unfinished-business)** — Full selection
 - 🎟️ **[Find Mariners Tickets — SeatGeek](https://seatgeek.com/seattle-mariners-tickets?subId1=mariners-2026-season-preview-unfinished-business)** — Games all season

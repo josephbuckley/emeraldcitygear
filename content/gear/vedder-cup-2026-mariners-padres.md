@@ -78,9 +78,9 @@ Until then: let's go win tonight.
 
 If you want to rep the right side of this rivalry, here's where to shop:
 
-- **[Julio Rodríguez jersey](https://fanatics.93n6tx.net/JkKGYq)** — the face of this franchise going forward
-- **[Cal Raleigh jersey](https://fanatics.93n6tx.net/2RaEB7)** — Big Dumper deserves to be in your closet
-- **[City Connect jersey](https://fanatics.93n6tx.net/GbKekE)** — easily the best alternate in baseball right now
+- **[Julio Rodríguez jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=vedder-cup-2026-mariners-padres)** — the face of this franchise going forward
+- **[Cal Raleigh jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=vedder-cup-2026-mariners-padres)** — Big Dumper deserves to be in your closet
+- **[City Connect jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=7999844789&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fmens-nike-royal-seattle-mariners-city-connect-replica-jersey%2Fo-3443%2Bt-47225561%2Bp-7999844789%2Bz-9-2399876313&intsrc=APIG_5042&subId1=vedder-cup-2026-mariners-padres)** — easily the best alternate in baseball right now
 - **[All Mariners jerseys](https://fanatics.93n6tx.net/MKAJYq)** — full selection if you're shopping for someone specific
 
 And if you want to be at T-Mobile Park when the Vedder Cup returns to Seattle in May:

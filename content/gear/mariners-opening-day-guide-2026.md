@@ -45,11 +45,11 @@ The two obvious choices for 2026:
 
 **Julio Rodríguez #44** — The face of the franchise, the guy you're betting the next decade on. If you don't have a J-Rod jersey yet, Opening Day is the occasion to fix that.
 
-👉 **[Julio Rodríguez Jersey — Fanatics](https://fanatics.93n6tx.net/JkKGYq?subId1=mariners-opening-day-guide-2026)**
+👉 **[Julio Rodríguez Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=mariners-opening-day-guide-2026)**
 
 **Cal Raleigh #29** — Big Dumper hit 60 home runs last season. He's getting a bobblehead for it on March 28 (two days after Opening Day). Wearing his jersey this week feels appropriate.
 
-👉 **[Cal Raleigh Jersey — Fanatics](https://fanatics.93n6tx.net/2RaEB7?subId1=mariners-opening-day-guide-2026)**
+👉 **[Cal Raleigh Jersey — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=mariners-opening-day-guide-2026)**
 
 Want something that honors the 50-year history? The Griffey cooperstown throwback never goes out of style.
 

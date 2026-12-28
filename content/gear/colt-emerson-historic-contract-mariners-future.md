@@ -70,10 +70,10 @@ When Emerson gets the call later this year, you'll want to be ready. Fair warnin
 
 Whether you're heading to T-Mobile Park for the Astros series or watching from home, rep the team right:
 
-- 🧢 **[Julio Rodríguez Jersey](https://fanatics.93n6tx.net/JkKGYq?subId1=colt-emerson-historic-contract-mariners-future)** — The face of the franchise
-- 🧢 **[Cal Raleigh Jersey](https://fanatics.93n6tx.net/2RaEB7?subId1=colt-emerson-historic-contract-mariners-future)** — Big Dumper himself
+- 🧢 **[Julio Rodríguez Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=colt-emerson-historic-contract-mariners-future)** — The face of the franchise
+- 🧢 **[Cal Raleigh Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=colt-emerson-historic-contract-mariners-future)** — Big Dumper himself
 - 🧢 **[Ken Griffey Jr. Jersey](https://fanatics.93n6tx.net/en19xO?subId1=colt-emerson-historic-contract-mariners-future)** — Always a classic
-- 🧢 **[City Connect Jerseys](https://fanatics.93n6tx.net/GbKekE?subId1=colt-emerson-historic-contract-mariners-future)** — Fresh Seattle drip
+- 🧢 **[City Connect Jerseys](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=7999844789&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fmens-nike-royal-seattle-mariners-city-connect-replica-jersey%2Fo-3443%2Bt-47225561%2Bp-7999844789%2Bz-9-2399876313&intsrc=APIG_5042&subId1=colt-emerson-historic-contract-mariners-future)** — Fresh Seattle drip
 - 🧢 **[All Mariners Jerseys](https://fanatics.93n6tx.net/MKAJYq?subId1=colt-emerson-historic-contract-mariners-future)** — Browse the full collection
 - 🎁 **[Shopping for a Mariners fan this Christmas?](/gear/mariners-christmas-gifts-2026/)** — 15 gift ideas for every budget, with Black Friday prices and shipping deadlines
 - 🎟️ **[Mariners Tickets on SeatGeek](https://seatgeek.com/seattle-mariners-tickets?subId1=colt-emerson-historic-contract-mariners-future)** — Snag seats for the Astros series April 10–13

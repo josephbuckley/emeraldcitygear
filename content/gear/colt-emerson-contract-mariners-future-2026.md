@@ -39,7 +39,7 @@ The no-trade clause is the cherry on top. This guy isn't going anywhere. The Mar
 
 ## The Context Makes It Even Better
 
-Think about who's already in this lineup. **Julio Rodríguez** — the franchise cornerstone, one of the most electric young outfielders in the game. [**Cal Raleigh**](https://fanatics.93n6tx.net/2RaEB7?subId1=colt-emerson-contract-mariners-future-2026) — Big Dumper himself, one of the best offensive catchers in baseball and a cult hero at T-Mobile Park. And now you're adding a potential All-Star shortstop to the core?
+Think about who's already in this lineup. **Julio Rodríguez** — the franchise cornerstone, one of the most electric young outfielders in the game. [**Cal Raleigh**](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=colt-emerson-contract-mariners-future-2026) — Big Dumper himself, one of the best offensive catchers in baseball and a cult hero at T-Mobile Park. And now you're adding a potential All-Star shortstop to the core?
 
 That's a foundation. That's not a team that's spinning its wheels waiting for something to happen — that's an organization that has a plan and is executing it.
 
@@ -49,11 +49,11 @@ Emerson will start 2026 at Triple-A Tacoma while he continues to develop, but if
 
 Here's the honest pitch: **right now is a great time to be a Mariners fan, and also a great time to stock up on gear.**
 
-If you've been on the fence about picking up a [Julio Rodríguez jersey](https://fanatics.93n6tx.net/JkKGYq?subId1=colt-emerson-contract-mariners-future-2026), this is your sign. Julio is the bridge between the team that suffered through years of near-misses and the team that's about to do something special. He's wearing the same number that'll hang from the rafters someday.
+If you've been on the fence about picking up a [Julio Rodríguez jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=colt-emerson-contract-mariners-future-2026), this is your sign. Julio is the bridge between the team that suffered through years of near-misses and the team that's about to do something special. He's wearing the same number that'll hang from the rafters someday.
 
-Same goes for [Cal Raleigh's jersey](https://fanatics.93n6tx.net/2RaEB7?subId1=colt-emerson-contract-mariners-future-2026) — Big Dumper merch practically sells itself. If you were at the park when he walked off the Yankees this week, you already know.
+Same goes for [Cal Raleigh's jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=colt-emerson-contract-mariners-future-2026) — Big Dumper merch practically sells itself. If you were at the park when he walked off the Yankees this week, you already know.
 
-For the fans who want to cover all their bases (pun absolutely intended), the [full Mariners jersey collection](https://fanatics.93n6tx.net/MKAJYq?subId1=colt-emerson-contract-mariners-future-2026) has you sorted. And if you want something that feels genuinely fresh and different, the [City Connect jerseys](https://fanatics.93n6tx.net/GbKekE?subId1=colt-emerson-contract-mariners-future-2026) remain one of the best alternate looks in the league — the teal-heavy design is pure Pacific Northwest.
+For the fans who want to cover all their bases (pun absolutely intended), the [full Mariners jersey collection](https://fanatics.93n6tx.net/MKAJYq?subId1=colt-emerson-contract-mariners-future-2026) has you sorted. And if you want something that feels genuinely fresh and different, the [City Connect jerseys](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=7999844789&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fmens-nike-royal-seattle-mariners-city-connect-replica-jersey%2Fo-3443%2Bt-47225561%2Bp-7999844789%2Bz-9-2399876313&intsrc=APIG_5042&subId1=colt-emerson-contract-mariners-future-2026) remain one of the best alternate looks in the league — the teal-heavy design is pure Pacific Northwest.
 
 ## The Astros Come to T-Mobile Next Week
 
