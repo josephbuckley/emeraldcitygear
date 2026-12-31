@@ -1,7 +1,7 @@
 ---
 title: "The Best Seattle Mariners Gifts for Christmas 2026 (For Every Kind of Fan)"
 date: 2026-03-18
-lastmod: 2026-12-28
+lastmod: 2026-12-31
 description: "The best Seattle Mariners Christmas gifts in 2026 — jerseys, hats, stocking stuffers, and holiday savings for every Mariners fan on your list."
 categories: ["Gear & Gifts"]
 tags: ["gifts", "christmas", "jerseys", "gear", "fanatics", "2026"]
@@ -31,10 +31,10 @@ gift_items:
     image: "/images/gear/mariners-59fifty-fitted.jpg"
     price: 32.49
     url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=9111878922&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhats%2Fmens-new-era-navy-seattle-mariners-authentic-collection-on-field-59fifty-fitted-hat%2Fo-1287%2Bt-25227717%2Bp-9111878922%2Bz-9-4199693126&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
-  - name: "Mariners Ornament"
-    description: "Mariners tree ornament — the most Christmas-specific gift there is; cheap, personal, and it comes out every December for years."
-    price: 19.99
-    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=best-mariners-gifts-2026"
+  - name: "Mariners Laser Engraved Glass Ornament"
+    description: "Laser engraved glass Mariners tree ornament — the most Christmas-specific gift there is; personal, and it comes out every December for years."
+    price: 29.99
+    url: "https://fanatics.93n6tx.net/aNa9Do?subId1=best-mariners-gifts-2026"
   - name: "Mariners Tumbler"
     description: "Mariners tumbler — used daily, practical, and always appreciated."
     price: 27.99
@@ -79,7 +79,7 @@ This guide is here to help. Updated for the 2026 holiday season with Christmas-s
 
 - **Best overall:** [Julio Rodríguez Mariners Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — replica, $120–$150
 - **For the die-hard:** [Cal Raleigh Mariners Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — the Big Dumper pick
-- **Best under $25:** [Mariners ornament set](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — stocking-stuffer tier, ~$20
+- **Best under $25:** [Mariners novelty socks](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=024447893&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fsocks%2Funisex-strideline-julio-rodriguez-seattle-mariners-player-card-crew-socks%2Fo-3493%2Bt-92558817%2Bp-024447893%2Bz-9-3552035247&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — stocking-stuffer tier, ~$20
 - **Best for kids:** [Youth Julio Rodríguez Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3555187973&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fyouth-nike-julio-rodriguez-white-seattle-mariners-home-replica-player-jersey%2Fo-1244%2Bt-69678828%2Bp-3555187973%2Bz-9-3552035247&intsrc=APIG_5042&subId1=best-mariners-gifts-2026) — ~$90
 - **Best experience:** [T-Mobile Park game tickets](https://seatgeek.com/seattle-mariners-tickets?subId1=best-mariners-gifts-2026) — a memory, not a thing
 
@@ -148,10 +148,10 @@ The stocking is where Mariners Christmas gifts get fun. Small, cheap, and fans g
 
 - **Mariners Bottle Opener or Keychain** — Used constantly, costs almost nothing
 - **Mariners Socks** — Sounds low-key but fans genuinely love good novelty socks
-- **Mariners Ornament** — A tree ornament is the most Christmas-specific Mariners gift there is
+- **Mariners Glass Ornament** — A tree ornament is the most Christmas-specific Mariners gift there is (~$30, slightly over stocking-stuffer tier but worth it)
 - **Mariners Coffee Mug** — The 15oz ceramic mugs run about $30, but watch for Black Friday drops under $25
 
-👉 **[Mariners 3-Pack Ornament Set — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=best-mariners-gifts-2026)**
+👉 **[Mariners Laser Engraved Glass Ornament — Fanatics](https://fanatics.93n6tx.net/aNa9Do?subId1=best-mariners-gifts-2026)**
 
 ---
 
@@ -220,7 +220,7 @@ Most "best Mariners gifts" guides default to men's jerseys. The women's gear sel
 |----------|-----------|--------|
 | Christmas (adult) | Julio or Cal jersey — buy with a rotating code | $90–$130 on sale |
 | Christmas (kid) | Youth jersey + hat | $80–$100 |
-| Stocking | Ornament, socks, or keychain | Under $25 |
+| Stocking | Socks, keychain, or glass ornament | $10–$30 |
 | Birthday (adult) | Julio or Cal jersey | $130–$150 |
 | "Just because" | Mariners tee or mug | $25–$40 |
 | Graduation | Personalized jersey | $180+ |

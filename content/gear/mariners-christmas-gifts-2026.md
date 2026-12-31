@@ -1,7 +1,7 @@
 ---
 title: "14 Seattle Mariners Christmas Gifts for 2026"
 date: 2026-10-06
-lastmod: 2026-12-28
+lastmod: 2026-12-31
 description: "The 2026 Seattle Mariners Christmas gift guide — 14 gift ideas for every budget, with honest prices and holiday savings."
 categories: ["Gear & Gifts"]
 tags: ["gifts", "christmas", "holiday", "fanatics", "2026"]
@@ -60,10 +60,10 @@ gift_items:
     image: "/images/gear/julio-number-tee.png"
     price: 29.99
     url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=136655785&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Ft-shirts%2Fmens-nike-julio-rodriguez-navy-seattle-mariners-fuse-name-and-number-t-shirt%2Fo-1233%2Bt-14227717%2Bp-136655785%2Bz-9-266642595&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026"
-  - name: "Mariners Ornament"
-    description: "Mariners tree ornament — the most Christmas-specific gift there is; cheap, personal, and it comes out every December for years."
-    price: 19.99
-    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026"
+  - name: "Mariners Laser Engraved Glass Ornament"
+    description: "Laser engraved glass Mariners tree ornament — the most Christmas-specific gift there is; personal, and it comes out every December for years."
+    price: 29.99
+    url: "https://fanatics.93n6tx.net/aNa9Do?subId1=mariners-christmas-gifts-2026"
   - name: "Mariners Novelty Socks"
     description: "Novelty Mariners socks — the stocking stuffer fans genuinely love and wear constantly."
     price: 19.99
@@ -100,7 +100,7 @@ Christmas shopping for a Mariners fan shouldn't require a scouting report. Here'
 - **Best overall:** [Julio Rodríguez Nike Home Replica Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4844907&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fjulio-rodriguez-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-4521%2Bt-47129984%2Bd-19445601%2Bf-8085888%2Bz-9-3929762452&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$135
 - **For the die-hard:** [Cal Raleigh Nike Home Replica Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=202262186&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fcal-raleigh-seattle-mariners-nike-home-replica-player-jersey-white%2Fo-3443%2Bt-92908817%2Bd-86441201%2Bf-541143927%2Bz-9-367931493&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$135
 - **Best under $50:** [New Era 59FIFTY Fitted Hat](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=9111878922&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhats%2Fmens-new-era-navy-seattle-mariners-authentic-collection-on-field-59fifty-fitted-hat%2Fo-1287%2Bt-25227717%2Bp-9111878922%2Bz-9-4199693126&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$32 on sale
-- **Best stocking stuffer:** [Mariners Ornament Set](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$20
+- **Best stocking stuffer:** [Mariners Novelty Socks](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=024447893&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fsocks%2Funisex-strideline-julio-rodriguez-seattle-mariners-player-card-crew-socks%2Fo-3493%2Bt-92558817%2Bp-024447893%2Bz-9-3552035247&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$20
 - **Best for kids:** [Youth Julio Rodríguez Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3555187973&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fyouth-nike-julio-rodriguez-white-seattle-mariners-home-replica-player-jersey%2Fo-1244%2Bt-69678828%2Bp-3555187973%2Bz-9-3552035247&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026) — ~$90
 
 ---
@@ -183,11 +183,11 @@ The budget-friendly Julio option. 47 Brand-style soft tees are the everyday wear
 
 👉 **[Julio Rodríguez Number T-Shirt — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=136655785&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Ft-shirts%2Fmens-nike-julio-rodriguez-navy-seattle-mariners-fuse-name-and-number-t-shirt%2Fo-1233%2Bt-14227717%2Bp-136655785%2Bz-9-266642595&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026)**
 
-## 11. Mariners Ornament Set — ~$20
+## 11. Mariners Laser Engraved Glass Ornament — ~$30
 
-The most Christmas-specific Mariners gift that exists. Cheap, personal, and it comes out of the box every December for years.
+The most Christmas-specific Mariners gift that exists. Personal, and it comes out of the box every December for years.
 
-👉 **[Mariners 3-Pack Ornament Set — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-christmas-gifts-2026)**
+👉 **[Mariners Laser Engraved Glass Ornament — Fanatics](https://fanatics.93n6tx.net/aNa9Do?subId1=mariners-christmas-gifts-2026)**
 
 ## 12. Mariners Novelty Socks — ~$20
 

@@ -1,7 +1,7 @@
 ---
 title: "10 Seattle Mariners Gifts Under $25 (2026)"
 date: 2026-10-13
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 description: "The 2026 Seattle Mariners budget gift guide — 10 gifts under $25 that fans will actually use, from novelty socks to rally towels, with honest prices."
 categories: ["Gear & Gifts"]
 tags: ["gifts", "budget", "under-25", "holiday", "fanatics", "2026"]
@@ -11,10 +11,10 @@ gift_items:
     description: "Strideline Julio Rodríguez player-card crew socks — the stocking stuffer fans genuinely love and wear constantly."
     price: 19.99
     url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=024447893&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fsocks%2Funisex-strideline-julio-rodriguez-seattle-mariners-player-card-crew-socks%2Fo-3493%2Bt-92558817%2Bp-024447893%2Bz-9-3552035247&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026"
-  - name: "Mariners Ornament"
-    description: "Mariners 3-pack ornament set — the most Christmas-specific gift there is; cheap, personal, and it comes out every December for years."
-    price: 19.99
-    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026"
+  - name: "Mariners Playmaker Mug"
+    description: "18oz Mariners Playmaker mug — the desk-and-morning-coffee gift fans actually use every day."
+    price: 18.99
+    url: "https://fanatics.93n6tx.net/OY2vLr?subId1=mariners-gifts-under-25-2026"
   - name: "Mariners Trucker Hat"
     description: "Nike Mariners club trucker hat — adjustable, everyday, and regularly on sale under $25."
     brand: "Nike"
@@ -22,8 +22,8 @@ gift_items:
     url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=464498897&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhats%2Fmens-nike-navy-seattle-mariners-club-trucker-adjustable-hat%2Fo-2387%2Bt-92558817%2Bp-464498897%2Bz-9-3302183419&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026"
   - name: "Mariners Pennant"
     description: "WinCraft 13\" x 32\" Mariners slogan pennant — the cheapest wall decor that actually means something, for a home office or a kid's room."
-    price: 23.99
-    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-wincraft-13-x-32-slogan-pennant%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026"
+    price: 29.99
+    url: "https://fanatics.93n6tx.net/aNa9Zo?subId1=mariners-gifts-under-25-2026"
   - name: "Kids Baseball Glove & Ball Set"
     description: "Franklin Sports Mariners teeball glove and ball set — the nudge toward Little League signups in the spring."
     price: 23.99
@@ -39,7 +39,7 @@ gift_items:
   - name: "Mariners Keychain"
     description: "WinCraft Mariners premium acrylic key ring — used every single day; the gift nobody buys for themselves but everybody uses."
     price: 9.99
-    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Faccessories%2Fseattle-mariners-wincraft-premium-team-acrylic-key-ring%2Fo-1265%2Bt-03015517%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026"
+    url: "https://fanatics.93n6tx.net/VOqvjM?subId1=mariners-gifts-under-25-2026"
   - name: "Mariners Clearance Tees (on sale under $25)"
     description: "Clearance Mariners tee — soft-style everyday wear that drops under $25 during Fanatics sales."
     image: "/images/gear/julio-fuse-tee.jpg"
@@ -53,11 +53,11 @@ gift_items:
     url: "https://fanatics.93n6tx.net/MKAJYq?subId1=mariners-gifts-under-25-2026"
 faq:
   - q: "What are the best Mariners gifts under $25?"
-    a: "Novelty socks (about $20), a Mariners ornament set (about $20), and a rally towel (about $8) are the can't-miss trio. Fans actually use all three, and each works as a stocking stuffer."
+    a: "Novelty socks (about $20), a Mariners mug (about $19), and a rally towel (about $8) are the can't-miss trio. Fans actually use all three, and each works as a stocking stuffer."
   - q: "Can you get a Mariners jersey for under $25?"
     a: "No — replica jerseys run $120–$150. The under-$25 hack is clearance: Fanatics regularly drops Mariners tees and adjustable hats under $25 during sales, especially during holiday sales."
   - q: "What is the best Mariners stocking stuffer?"
-    a: "A Mariners ornament is the most Christmas-specific pick — cheap, personal, and it comes out of the box every December for years. Novelty socks are the runner-up."
+    a: "Novelty socks are the safest pick — cheap, personal, and fans genuinely wear them. A Mariners mug is the runner-up."
   - q: "When do Mariners gifts under $25 go on sale?"
     a: "During Fanatics sales. Fanatics runs rotating codes — a 25%-off code takes a $20 pick to about $15. Check the current code at checkout."
 cover:
@@ -67,13 +67,13 @@ cover:
 
 Not every Mariners gift needs to be a jersey. The under-$25 tier is where the stocking stuffers and the "I saw this and thought of you" gifts live — and honestly, fans use this stuff every day. Here's the 2026 list, all honestly under twenty-five bucks.
 
-**The short version:** socks, ornaments, and rally towels are the can't-miss trio. Watch Fanatics clearance for tees and hats that dip under $25 during sales — Fanatics runs rotating codes, so check the current code at checkout.
+**The short version:** socks, mugs, and rally towels are the can't-miss trio. Watch Fanatics clearance for tees and hats that dip under $25 during sales — Fanatics runs rotating codes, so check the current code at checkout.
 
 ## Quick picks
 
 - **Best overall:** [Mariners Novelty Socks](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=024447893&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fsocks%2Funisex-strideline-julio-rodriguez-seattle-mariners-player-card-crew-socks%2Fo-3493%2Bt-92558817%2Bp-024447893%2Bz-9-3552035247&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026) — ~$20
-- **Most Christmas-specific:** [Mariners Ornament Set](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026) — ~$20
-- **Best desk gift:** [Mariners Pennant](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-wincraft-13-x-32-slogan-pennant%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026) — ~$24
+- **Best desk gift:** [Mariners Playmaker Mug](https://fanatics.93n6tx.net/OY2vLr?subId1=mariners-gifts-under-25-2026) — ~$19 — ~$20
+- **Best wall gift:** [Mariners Pennant](https://fanatics.93n6tx.net/aNa9Zo?subId1=mariners-gifts-under-25-2026) — ~$24
 - **Best sale hack:** [Clearance Tees](https://fanatics.93n6tx.net/MKAJYq?subId1=mariners-gifts-under-25-2026) — under $25 on sale
 
 ---
@@ -84,11 +84,11 @@ Sounds low-key. Fans genuinely love good novelty socks — the Strideline Julio 
 
 👉 **[Julio Rodríguez Player Card Socks — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=024447893&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fsocks%2Funisex-strideline-julio-rodriguez-seattle-mariners-player-card-crew-socks%2Fo-3493%2Bt-92558817%2Bp-024447893%2Bz-9-3552035247&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026)**
 
-## 2. Mariners Ornament Set — ~$20
+## 2. Mariners Playmaker Mug — ~$19
 
-The most Christmas-specific Mariners gift that exists. The 3-pack set is cheap, personal, and it comes out of the box every December for years.
+An 18oz mug is the gift that gets used every single morning — desk, kitchen, game-day coffee. Cheap, personal, zero sizing risk.
 
-👉 **[Mariners 3-Pack Ornament Set — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026)**
+👉 **[Mariners 18oz Playmaker Mug — Fanatics](https://fanatics.93n6tx.net/OY2vLr?subId1=mariners-gifts-under-25-2026)**
 
 ## 3. Mariners Trucker Hat — ~$24 on sale
 
@@ -96,11 +96,11 @@ The everyday hat. The Nike club trucker is adjustable, casual, and regularly kno
 
 👉 **[Mariners Trucker Hat — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=464498897&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhats%2Fmens-nike-navy-seattle-mariners-club-trucker-adjustable-hat%2Fo-2387%2Bt-92558817%2Bp-464498897%2Bz-9-3302183419&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026)**
 
-## 4. Mariners Pennant — ~$24
+## 4. Mariners Pennant — ~$30, often on sale under $25
 
-The classic. A WinCraft pennant on the wall of a home office or a kid's room never goes out of style, and it's the cheapest wall decor that actually means something.
+The classic. A WinCraft pennant on the wall of a home office or a kid's room never goes out of style, and it's the cheapest wall decor that actually means something. List price has crept to ~$30, but it regularly drops under $25 during Fanatics sales — check the current code.
 
-👉 **[Mariners Pennant — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-wincraft-13-x-32-slogan-pennant%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026)**
+👉 **[Mariners Pennant — Fanatics](https://fanatics.93n6tx.net/aNa9Zo?subId1=mariners-gifts-under-25-2026)**
 
 ## 5. Kids Baseball Glove & Ball Set — ~$24
 
@@ -124,7 +124,7 @@ For the jacket, the backpack, the lanyard. The WinCraft primary-logo collector p
 
 Used every single day. The kind of gift nobody buys for themselves but everybody uses.
 
-👉 **[Mariners Keychain — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Faccessories%2Fseattle-mariners-wincraft-premium-team-acrylic-key-ring%2Fo-1265%2Bt-03015517%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-under-25-2026)**
+👉 **[Mariners Keychain — Fanatics](https://fanatics.93n6tx.net/VOqvjM?subId1=mariners-gifts-under-25-2026)**
 
 ## 9. Clearance Tees — under $25 on sale
 
@@ -146,7 +146,7 @@ Same deal: the 9FORTY adjustable is ~$35 at full price, but clearance and sale e
 
 ## When to Buy
 
-- **Rotating codes:** Fanatics keeps rotating promo codes — check the current code at checkout. A 25%-off code takes a ~$20 ornament set or socks to about $15. Watch the clearance tees and hats in items 9 and 10 — that's when they actually hit under-$25 prices.
+- **Rotating codes:** Fanatics keeps rotating promo codes — check the current code at checkout. A 25%-off code takes ~$20 socks or a mug to about $15. Watch the clearance tees and hats in items 9 and 10 — that's when they actually hit under-$25 prices.
 - **Before the season:** spring is when the new gear drops and last year's styles hit clearance.
 
 ---
@@ -155,7 +155,7 @@ Same deal: the 9FORTY adjustable is ~$35 at full price, but clearance and sale e
 
 ### What are the best Mariners gifts under $25?
 
-Novelty socks (about $20), a Mariners ornament set (about $20), and a rally towel (about $8) are the can't-miss trio. Fans actually use all three, and each works as a stocking stuffer.
+Novelty socks (about $20), a Mariners mug (about $19), and a rally towel (about $8) are the can't-miss trio. Fans actually use all three, and each works as a stocking stuffer.
 
 ### Can you get a Mariners jersey for under $25?
 
@@ -163,7 +163,7 @@ No — replica jerseys run $120–$150. The under-$25 hack is clearance: Fanatic
 
 ### What is the best Mariners stocking stuffer?
 
-A Mariners ornament is the most Christmas-specific pick — cheap, personal, and it comes out of the box every December for years. Novelty socks are the runner-up.
+Novelty socks are the safest pick — cheap, personal, and fans genuinely wear them. A Mariners mug is the runner-up.
 
 ### When do Mariners gifts under $25 go on sale?
 

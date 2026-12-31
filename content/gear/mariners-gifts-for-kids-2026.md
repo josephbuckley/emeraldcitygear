@@ -1,7 +1,7 @@
 ---
 title: "10 Seattle Mariners Gifts for Kids (2026)"
 date: 2026-10-13
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 description: "The 2026 Seattle Mariners kids' gift guide — 10 gifts young fans will actually love, from youth jerseys to the Mariner Moose pillow, with honest prices."
 categories: ["Gear & Gifts"]
 tags: ["gifts", "kids", "holiday", "fanatics", "2026"]
@@ -40,10 +40,10 @@ gift_items:
     description: "Franklin Sports Mariners teeball glove and ball set — the nudge toward Little League signups in the spring."
     price: 23.99
     url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355778567&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Faccessories%2Fyouth-franklin-sports-seattle-mariners-teeball-glove-and-ball-set%2Fo-1209%2Bt-14779917%2Bp-1355778567%2Bz-9-237712002&intsrc=APIG_5042&subId1=mariners-gifts-for-kids-2026"
-  - name: "Mariners Ornament"
-    description: "Mariners tree ornament — the most Christmas-specific gift there is; cheap, personal, and it comes out every December for years."
-    price: 19.99
-    url: "https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-for-kids-2026"
+  - name: "Mariners Laser Engraved Glass Ornament"
+    description: "Laser engraved glass Mariners tree ornament — the most Christmas-specific gift there is; personal, and it comes out every December for years."
+    price: 29.99
+    url: "https://fanatics.93n6tx.net/aNa9Do?subId1=mariners-gifts-for-kids-2026"
   - name: "Mariners Backpack"
     description: "Mariners backpack — the school-year gift, carried 180 days a year, the best cost-per-wear on the list."
     price: 39.99
@@ -73,7 +73,7 @@ Kids don't care about your gift budget. They care about whether they look like t
 
 - **Best overall:** [Youth Julio Rodríguez Jersey](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=3555187973&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fjerseys%2Fyouth-nike-julio-rodriguez-white-seattle-mariners-home-replica-player-jersey%2Fo-1244%2Bt-69678828%2Bp-3555187973%2Bz-9-3552035247&intsrc=APIG_5042&subId1=mariners-gifts-for-kids-2026) — ~$90
 - **Best for little kids:** [Mariner Moose Plushie Pillow](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=4900658&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Faccessories%2Fseattle-mariners-plushie-mascot-pillow%2Fo-3409%2Bt-81346617%2Bd-8644994%2Bf-4736732%2Bz-8-32276783&intsrc=APIG_5042&subId1=mariners-gifts-for-kids-2026) — ~$35
-- **Best budget pick:** [Mariners Ornament Set](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-for-kids-2026) — ~$20
+- **Best budget pick:** [Mariners Laser Engraved Glass Ornament](https://fanatics.93n6tx.net/aNa9Do?subId1=mariners-gifts-for-kids-2026) — ~$30
 - **Best no-size-guessing:** [Kids Mariners Adjustable Cap](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355885623&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhats%2Fyouth-new-era-navy-seattle-mariners-9forty-a-frame-adjustable-hat%2Fo-1287%2Bt-36118805%2Bp-1355885623%2Bz-9-2637740025&intsrc=APIG_5042&subId1=mariners-gifts-for-kids-2026) — ~$30
 
 ---
@@ -128,11 +128,11 @@ The gift that gets them outside. The Franklin Sports Mariners teeball glove and 
 
 👉 **[Kids Mariners Glove & Ball Set — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355778567&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Faccessories%2Fyouth-franklin-sports-seattle-mariners-teeball-glove-and-ball-set%2Fo-1209%2Bt-14779917%2Bp-1355778567%2Bz-9-237712002&intsrc=APIG_5042&subId1=mariners-gifts-for-kids-2026)**
 
-## 8. Mariners Ornament Set — ~$20
+## 8. Mariners Laser Engraved Glass Ornament — ~$30
 
-Kids love hanging their own ornament. The 3-pack set is cheap, it's personal, and it comes out of the box every December for years.
+Kids love hanging their own ornament. The laser engraved glass one is personal, and it comes out of the box every December for years.
 
-👉 **[Mariners 3-Pack Ornament Set — Fanatics](https://fanatics.93n6tx.net/c/7098088/669352/9663?prodsku=1355997823&u=https%3A%2F%2Fwww.fanatics.com%2Fmlb%2Fseattle-mariners%2Fhome-and-office%2Fseattle-mariners-3-pack-ornament-set%2Fo-2321%2Bt-47113361%2Bp-1355997823%2Bz-9-4289799974&intsrc=APIG_5042&subId1=mariners-gifts-for-kids-2026)**
+👉 **[Mariners Laser Engraved Glass Ornament — Fanatics](https://fanatics.93n6tx.net/aNa9Do?subId1=mariners-gifts-for-kids-2026)**
 
 ## 9. Mariners Backpack — ~$40
 
